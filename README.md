@@ -73,6 +73,37 @@ These were taken on the old pipeline using the PhiUSIIL pre-extracted feature se
 
 Removing webpage features had almost no effect on performance, which confirms that URL-derived features carry most of the predictive signal on that dataset.
 
+## Usage
+
+### Installation
+
+```bash
+# optional
+python -m venv .venv
+source .venv/bin/activate
+
+pip install streamlit scikit-learn joblib pandas
+
+python src/prepare_dataset.py
+python src/train_model.py
+```
+
+### Interaction
+
+```bash
+# For usage via commandline
+python src/cli.py "https://example.com"
+
+# Via Web UI
+streamlit run src/streamlit_ui.py
+```
+
+### Testing
+
+```bash
+python src/test_models.py
+```
+
 ## Credits and Citations
 
 ### PhiUSIIL dataset `datasets/dataset.csv`
